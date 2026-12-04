@@ -1,6 +1,0 @@
-{
-  "name": "C4C4-TV Pro",
-  "description": "Free unlimited IPTV player with TiviMate-inspired dark UI, M3U/M3U8, Xtream Codes, Stalker MAC, EPG guide, catch-up TV, and multi-format Media3 playback for Phone, STB, Android TV, and Google TV.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
